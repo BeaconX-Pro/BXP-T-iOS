@@ -6,91 +6,85 @@ PODS:
   - Masonry (1.1.0)
   - MJRefresh (3.7.9)
   - MKBaseBleModule (1.1.4)
-  - MKBaseModuleLibrary (2.2.6):
+  - MKBaseModuleLibrary (2.2.8):
     - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base (= 2.2.6)
-    - MKBaseModuleLibrary/Category (= 2.2.6)
-    - MKBaseModuleLibrary/Defines (= 2.2.6)
-    - MKBaseModuleLibrary/Tools (= 2.2.6)
+    - MKBaseModuleLibrary/Base (= 2.2.8)
+    - MKBaseModuleLibrary/Category (= 2.2.8)
+    - MKBaseModuleLibrary/Defines (= 2.2.8)
+    - MKBaseModuleLibrary/Tools (= 2.2.8)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base (2.2.6):
+  - MKBaseModuleLibrary/Base (2.2.8):
     - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base/Controller (= 2.2.6)
-    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.6)
-    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.6)
-    - MKBaseModuleLibrary/Base/View (= 2.2.6)
+    - MKBaseModuleLibrary/Base/Controller (= 2.2.8)
+    - MKBaseModuleLibrary/Base/MKBaseCell (= 2.2.8)
+    - MKBaseModuleLibrary/Base/NavigationController (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View (= 2.2.8)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/Controller (2.2.6):
+  - MKBaseModuleLibrary/Base/Controller (2.2.8):
     - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/NavigationBar
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.6):
-    - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Category
-    - MKBaseModuleLibrary/Defines
-    - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/NavigationController (2.2.6):
+  - MKBaseModuleLibrary/Base/MKBaseCell (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View (2.2.6):
-    - Masonry (~> 1.1)
-    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.6)
-    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.6)
-    - MKBaseModuleLibrary/Category
-    - MKBaseModuleLibrary/Defines
-    - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.6):
+  - MKBaseModuleLibrary/Base/NavigationController (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Base/View/TableView (2.2.6):
+  - MKBaseModuleLibrary/Base/View (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Base/View/CollectionView (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View/NavigationBar (= 2.2.8)
+    - MKBaseModuleLibrary/Base/View/TableView (= 2.2.8)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/CollectionView (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Category
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Category (2.2.6):
+  - MKBaseModuleLibrary/Base/View/NavigationBar (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Base/View/TableView (2.2.8):
+    - Masonry (~> 1.1)
+    - MKBaseModuleLibrary/Category
+    - MKBaseModuleLibrary/Defines
+    - Toast (~> 4.1)
+  - MKBaseModuleLibrary/Category (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - MKBaseModuleLibrary/Tools/MKClassInfo
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Defines (2.2.6):
+  - MKBaseModuleLibrary/Defines (2.2.8):
     - Masonry (~> 1.1)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools (2.2.6):
+  - MKBaseModuleLibrary/Tools (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
-    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.6)
-    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.6)
+    - MKBaseModuleLibrary/Tools/MKClassInfo (= 2.2.8)
+    - MKBaseModuleLibrary/Tools/MKExcelManager (= 2.2.8)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.6):
+  - MKBaseModuleLibrary/Tools/MKClassInfo (2.2.8):
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
-  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.6):
+  - MKBaseModuleLibrary/Tools/MKExcelManager (2.2.8):
     - libxlsxwriter (~> 1.1.7)
     - Masonry (~> 1.1)
     - MKBaseModuleLibrary/Defines
     - SSZipArchive (~> 2.4.0)
     - Toast (~> 4.1)
-    - WRNavigationBar (~> 1.4)
   - MKBeaconXCustomUI (1.0.10):
     - MKBaseModuleLibrary
     - MKBeaconXCustomUI/Defines (= 1.0.10)
@@ -251,52 +245,19 @@ PODS:
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MLInputDodger
-  - MKBeaconXTag (0.1.0):
-    - MKBeaconXTag/ConnectManager (= 0.1.0)
-    - MKBeaconXTag/CTMediator (= 0.1.0)
-    - MKBeaconXTag/Functions (= 0.1.0)
-    - MKBeaconXTag/SDK (= 0.1.0)
-    - MKBeaconXTag/Target (= 0.1.0)
-  - MKBeaconXTag/ConnectManager (0.1.0):
+  - MKBeaconXTag (0.1.1):
+    - MKBeaconXTag/ConnectManager (= 0.1.1)
+    - MKBeaconXTag/CTMediator (= 0.1.1)
+    - MKBeaconXTag/Functions (= 0.1.1)
+    - MKBeaconXTag/SDK (= 0.1.1)
+    - MKBeaconXTag/Target (= 0.1.1)
+  - MKBeaconXTag/ConnectManager (0.1.1):
     - MKBaseModuleLibrary
     - MKBeaconXTag/SDK
-  - MKBeaconXTag/CTMediator (0.1.0):
+  - MKBeaconXTag/CTMediator (0.1.1):
     - CTMediator
     - MKBaseModuleLibrary
-  - MKBeaconXTag/Functions (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/AboutPage (= 0.1.0)
-    - MKBeaconXTag/Functions/AccelerationPage (= 0.1.0)
-    - MKBeaconXTag/Functions/DeviceInfoPage (= 0.1.0)
-    - MKBeaconXTag/Functions/HallSensorPage (= 0.1.0)
-    - MKBeaconXTag/Functions/QuickSwitchPage (= 0.1.0)
-    - MKBeaconXTag/Functions/RemoteReminderPage (= 0.1.0)
-    - MKBeaconXTag/Functions/ScanPage (= 0.1.0)
-    - MKBeaconXTag/Functions/SensorConfigPage (= 0.1.0)
-    - MKBeaconXTag/Functions/SettingPage (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotConfigPage (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotPage (= 0.1.0)
-    - MKBeaconXTag/Functions/StaticHeartbeatPage (= 0.1.0)
-    - MKBeaconXTag/Functions/TabBarPage (= 0.1.0)
-    - MKBeaconXTag/Functions/UpdatePage (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/AboutPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/AboutPage/Controller (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/AboutPage/Controller (0.1.0):
+  - MKBeaconXTag/Functions (0.1.1):
     - HHTransition
     - MKBaseModuleLibrary
     - MKBeaconXCustomUI
@@ -305,484 +266,9 @@ PODS:
     - MKBeaconXTag/SDK
     - MKCustomUIModule
     - MLInputDodger
-  - MKBeaconXTag/Functions/AccelerationPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/AccelerationPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/AccelerationPage/Model (= 0.1.0)
-    - MKBeaconXTag/Functions/AccelerationPage/View (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/AccelerationPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/AccelerationPage/Model
-    - MKBeaconXTag/Functions/AccelerationPage/View
-    - MKBeaconXTag/Functions/StaticHeartbeatPage/Controller
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/AccelerationPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/AccelerationPage/View (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/DeviceInfoPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/DeviceInfoPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/DeviceInfoPage/Model (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/DeviceInfoPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/DeviceInfoPage/Model
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/DeviceInfoPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/HallSensorPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/HallSensorPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/HallSensorPage/Model (= 0.1.0)
-    - MKBeaconXTag/Functions/HallSensorPage/View (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/HallSensorPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/HallSensorPage/Model
-    - MKBeaconXTag/Functions/HallSensorPage/View
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/HallSensorPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/HallSensorPage/View (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/QuickSwitchPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/QuickSwitchPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/QuickSwitchPage/Model (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/QuickSwitchPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/QuickSwitchPage/Model
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/QuickSwitchPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/RemoteReminderPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/RemoteReminderPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/RemoteReminderPage/Model (= 0.1.0)
-    - MKBeaconXTag/Functions/RemoteReminderPage/View (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/RemoteReminderPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/RemoteReminderPage/Model
-    - MKBeaconXTag/Functions/RemoteReminderPage/View
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/RemoteReminderPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/RemoteReminderPage/View (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/ScanPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/ScanPage/Adopter (= 0.1.0)
-    - MKBeaconXTag/Functions/ScanPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/ScanPage/Model (= 0.1.0)
-    - MKBeaconXTag/Functions/ScanPage/View (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/ScanPage/Adopter (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/ScanPage/Model
-    - MKBeaconXTag/Functions/ScanPage/View
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/ScanPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/AboutPage/Controller
-    - MKBeaconXTag/Functions/ScanPage/Adopter
-    - MKBeaconXTag/Functions/ScanPage/Model
-    - MKBeaconXTag/Functions/ScanPage/View
-    - MKBeaconXTag/Functions/TabBarPage/Controller
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/ScanPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/ScanPage/View (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/ScanPage/Model
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SensorConfigPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SensorConfigPage/Controller (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SensorConfigPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/AccelerationPage/Controller
-    - MKBeaconXTag/Functions/HallSensorPage/Controller
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SettingPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SettingPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/SettingPage/Model (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SettingPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/QuickSwitchPage/Controller
-    - MKBeaconXTag/Functions/RemoteReminderPage/Controller
-    - MKBeaconXTag/Functions/SensorConfigPage/Controller
-    - MKBeaconXTag/Functions/SettingPage/Model
-    - MKBeaconXTag/Functions/UpdatePage/Controller
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SettingPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotConfigPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SlotConfigPage/Adopter (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotConfigPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotConfigPage/Defines (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotConfigPage/Model (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotConfigPage/View (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotConfigPage/Adopter (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotConfigPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SlotConfigPage/Adopter
-    - MKBeaconXTag/Functions/SlotConfigPage/Defines
-    - MKBeaconXTag/Functions/SlotConfigPage/Model
-    - MKBeaconXTag/Functions/SlotConfigPage/View
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotConfigPage/Defines (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotConfigPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SlotConfigPage/Defines
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotConfigPage/View (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SlotConfigPage/Adopter
-    - MKBeaconXTag/Functions/SlotConfigPage/Defines
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SlotPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/SlotPage/Model (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/SlotConfigPage/Controller
-    - MKBeaconXTag/Functions/SlotPage/Model
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/SlotPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/StaticHeartbeatPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/StaticHeartbeatPage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/StaticHeartbeatPage/Model (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/StaticHeartbeatPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/StaticHeartbeatPage/Model
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/StaticHeartbeatPage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/TabBarPage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/TabBarPage/Controller (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/TabBarPage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/DeviceInfoPage/Controller
-    - MKBeaconXTag/Functions/SettingPage/Controller
-    - MKBeaconXTag/Functions/SlotPage/Controller
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/UpdatePage (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/UpdatePage/Controller (= 0.1.0)
-    - MKBeaconXTag/Functions/UpdatePage/Model (= 0.1.0)
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/UpdatePage/Controller (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/Functions/UpdatePage/Model
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/Functions/UpdatePage/Model (0.1.0):
-    - HHTransition
-    - MKBaseModuleLibrary
-    - MKBeaconXCustomUI
-    - MKBeaconXTag/ConnectManager
-    - MKBeaconXTag/CTMediator
-    - MKBeaconXTag/SDK
-    - MKCustomUIModule
-    - MLInputDodger
-  - MKBeaconXTag/SDK (0.1.0):
+  - MKBeaconXTag/SDK (0.1.1):
     - MKBaseBleModule
-  - MKBeaconXTag/Target (0.1.0):
+  - MKBeaconXTag/Target (0.1.1):
     - MKBeaconXTag/Functions
   - MKCustomUIModule (2.1.10):
     - CircleProgressBar (~> 0.2)
@@ -1143,7 +629,6 @@ PODS:
   - MLInputDodger (1.5.2)
   - SSZipArchive (2.4.3)
   - Toast (4.1.1)
-  - WRNavigationBar (1.4.0)
 
 DEPENDENCIES:
   - MKBeaconXTag (from `../`)
@@ -1163,7 +648,6 @@ SPEC REPOS:
     - MLInputDodger
     - SSZipArchive
     - Toast
-    - WRNavigationBar
 
 EXTERNAL SOURCES:
   MKBeaconXTag:
@@ -1177,14 +661,13 @@ SPEC CHECKSUMS:
   Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
-  MKBaseModuleLibrary: 42c50100661a5b394e396fbffb402350786dbc55
+  MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKBeaconXCustomUI: 23e048b00d8caa8b3599bbb70bbe933804c4d361
-  MKBeaconXTag: cc302b47826c92e82024d77b53751e63969283a5
+  MKBeaconXTag: 1262f67803d921a87aaf3cf429844971df6b173b
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
-  WRNavigationBar: 10bfdf96addf14d640d07c2ef08a029c18d8af10
 
 PODFILE CHECKSUM: c2491f15131f3fef47b3bdacd8f31ed48be0ab32
 
