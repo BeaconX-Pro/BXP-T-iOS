@@ -245,19 +245,19 @@ PODS:
     - MKBaseModuleLibrary
     - MKCustomUIModule
     - MLInputDodger
-  - MKBeaconXTag (0.1.1):
-    - MKBeaconXTag/ConnectManager (= 0.1.1)
-    - MKBeaconXTag/CTMediator (= 0.1.1)
-    - MKBeaconXTag/Functions (= 0.1.1)
-    - MKBeaconXTag/SDK (= 0.1.1)
-    - MKBeaconXTag/Target (= 0.1.1)
-  - MKBeaconXTag/ConnectManager (0.1.1):
+  - MKBeaconXTag (0.1.2):
+    - MKBeaconXTag/ConnectManager (= 0.1.2)
+    - MKBeaconXTag/CTMediator (= 0.1.2)
+    - MKBeaconXTag/Functions (= 0.1.2)
+    - MKBeaconXTag/SDK (= 0.1.2)
+    - MKBeaconXTag/Target (= 0.1.2)
+  - MKBeaconXTag/ConnectManager (0.1.2):
     - MKBaseModuleLibrary
     - MKBeaconXTag/SDK
-  - MKBeaconXTag/CTMediator (0.1.1):
+  - MKBeaconXTag/CTMediator (0.1.2):
     - CTMediator
     - MKBaseModuleLibrary
-  - MKBeaconXTag/Functions (0.1.1):
+  - MKBeaconXTag/Functions (0.1.2):
     - HHTransition
     - MKBaseModuleLibrary
     - MKBeaconXCustomUI
@@ -266,9 +266,9 @@ PODS:
     - MKBeaconXTag/SDK
     - MKCustomUIModule
     - MLInputDodger
-  - MKBeaconXTag/SDK (0.1.1):
+  - MKBeaconXTag/SDK (0.1.2):
     - MKBaseBleModule
-  - MKBeaconXTag/Target (0.1.1):
+  - MKBeaconXTag/Target (0.1.2):
     - MKBeaconXTag/Functions
   - MKCustomUIModule (2.1.10):
     - CircleProgressBar (~> 0.2)
@@ -663,12 +663,12 @@ SPEC CHECKSUMS:
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: b57331db53cebd9c822ce5881ee84429088dc995
   MKBeaconXCustomUI: 23e048b00d8caa8b3599bbb70bbe933804c4d361
-  MKBeaconXTag: 1262f67803d921a87aaf3cf429844971df6b173b
+  MKBeaconXTag: 7610f16c9d024e593fdb95d0224753c5f7c11da5
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
 
-PODFILE CHECKSUM: c2491f15131f3fef47b3bdacd8f31ed48be0ab32
+PODFILE CHECKSUM: be97fe10fd771d1b04c32309979fb667ef8c03f0
 
 COCOAPODS: 1.16.2
