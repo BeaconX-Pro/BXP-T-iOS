@@ -1,0 +1,1 @@
+../Functions/SlotConfigPage/Adopter/MKBXTSlotTriggerViewAdopter.h

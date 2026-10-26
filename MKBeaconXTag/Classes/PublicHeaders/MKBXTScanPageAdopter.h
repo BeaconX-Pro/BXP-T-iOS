@@ -1,0 +1,1 @@
+../Functions/ScanPage/Adopter/MKBXTScanPageAdopter.h
