@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseBleModule.git", from: "1.1.6"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseModuleLibrary.git", from: "2.2.19"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBaseModuleLibrary.git", from: "2.2.21"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.14"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKBeaconXCustomUI.git", from: "1.0.16"),
     ],
@@ -28,11 +28,6 @@ let package = Package(
                 "MKBeaconXCustomUI",
             ],
             path: "MKBeaconXTag",
-            exclude: [
-                "Classes/Vendor/CTMediator",
-                "Classes/Vendor/HHTransition",
-                "Classes/Vendor/MLInputDodger",
-            ],
             sources: ["Classes"],
             resources: [.process("Assets")],
             cSettings: [
@@ -74,9 +69,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/TabBarPage/Controller"),
                 .headerSearchPath("Classes/Functions/UpdatePage/Controller"),
                 .headerSearchPath("Classes/Functions/UpdatePage/Model"),
-                .headerSearchPath("Classes/Vendor/CTMediator"),
-                .headerSearchPath("Classes/Vendor/HHTransition"),
-                .headerSearchPath("Classes/Vendor/MLInputDodger"),
             ],
             linkerSettings: [
                 .linkedFramework("UIKit"),
