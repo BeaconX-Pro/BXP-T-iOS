@@ -1,1 +1,0 @@
-../SDK/MKBXTTaskAdopter.h

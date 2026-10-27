@@ -1,1 +1,0 @@
-../Functions/StaticHeartbeatPage/Model/MKBXTStaticHeartbeatModel.h
