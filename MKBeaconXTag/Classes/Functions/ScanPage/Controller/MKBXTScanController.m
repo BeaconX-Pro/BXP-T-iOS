@@ -59,7 +59,8 @@ static NSTimeInterval const kRefreshInterval = 0.5f;
 UITableViewDataSource,
 MKBXScanSearchButtonDelegate,
 mk_bxt_centralManagerScanDelegate,
-MKBXTScanDeviceInfoCellDelegate>
+MKBXTScanDeviceInfoCellDelegate,
+MKBXTTabBarControllerDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 

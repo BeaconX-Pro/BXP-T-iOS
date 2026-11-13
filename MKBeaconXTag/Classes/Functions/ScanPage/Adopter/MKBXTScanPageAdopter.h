@@ -11,7 +11,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 @class MKBXTBaseBeacon;
-@class MKBXScanInfoCellModel;
+@class MKBXTScanInfoCellModel;
 @interface MKBXTScanPageAdopter : NSObject
 
 
@@ -30,7 +30,7 @@ NS_ASSUME_NONNULL_BEGIN
 /// @param beacon 扫描到的beacon数据
 + (NSObject *)parseBeaconDatas:(MKBXTBaseBeacon *)beacon;
 
-+ (MKBXScanInfoCellModel *)parseBaseBeaconToInfoModel:(MKBXTBaseBeacon *)beacon;
++ (MKBXTScanInfoCellModel *)parseBaseBeaconToInfoModel:(MKBXTBaseBeacon *)beacon;
 
 /// 新扫描到的数据已经在列表的数据源中存在，则需要将扫描到的数据结合列表数据源中的数据进行处理
 /*
@@ -38,7 +38,7 @@ NS_ASSUME_NONNULL_BEGIN
  */
 /// @param exsitModel 列表数据源中已经存在的数据
 /// @param beacon 刚扫描到的beacon数据
-+ (void)updateInfoCellModel:(MKBXScanInfoCellModel *)exsitModel beaconData:(MKBXTBaseBeacon *)beacon;
++ (void)updateInfoCellModel:(MKBXTScanInfoCellModel *)exsitModel beaconData:(MKBXTBaseBeacon *)beacon;
 
 /// 根据不同的dataModel加载cell
 /*

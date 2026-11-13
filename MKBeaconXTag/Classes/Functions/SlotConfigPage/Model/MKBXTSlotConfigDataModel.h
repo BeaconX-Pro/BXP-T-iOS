@@ -14,6 +14,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MKBXTSlotConfigDataModel : NSObject
 
+@property (nonatomic, strong)NSArray *slotList;
+
 @property (nonatomic, assign)bxt_slotType slotType;
 
 #pragma mark - advContent Param

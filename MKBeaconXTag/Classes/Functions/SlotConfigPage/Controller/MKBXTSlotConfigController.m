@@ -19,6 +19,7 @@
 
 #import "MKHudManager.h"
 #import "MKTableSectionLineHeader.h"
+#import "MKAlertView.h"
 
 #import "MKBXTSlotConfigDataModel.h"
 
@@ -290,6 +291,30 @@ MKBXTSlotTriggerCellDelegate>
 }
 
 - (void)saveDataToDevice {
+    if (self.dataModel.slotType == bxt_slotType_null) {
+        BOOL allNull = YES;
+        for (NSInteger i = 0; i < self.dataModel.slotList.count; i++) {
+            if (i == self.slotIndex) {
+                // 当前通道即将保存为 null，按 @"ff" 处理
+                continue;
+            }
+            NSString *value = self.dataModel.slotList[i];
+            if (![value isEqualToString:@"ff"]) {
+                allNull = NO;
+                break;
+            }
+        }
+        if (allNull) {
+            MKAlertViewAction *cancelAction = [[MKAlertViewAction alloc] initWithTitle:@"OK" handler:^{
+            }];
+            NSString *msg = @"*Please ensure that at lease 1 SLOT is enabled";
+            MKAlertView *alertView = [[MKAlertView alloc] init];
+            [alertView addAction:cancelAction];
+            [alertView showAlertWithTitle:@"Warning!" message:msg notificationName:@"mk_bxt_needDismissAlert"];
+            return;
+        }
+    }
+    
     [[MKHudManager share] showHUDWithTitle:@"Config..." inView:self.view isPenetration:NO];
     @weakify(self);
     [self.dataModel configWithSucBlock:^{

@@ -42,6 +42,10 @@
 #pragma mark - public method
 - (void)readWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
+        if (![self readSlotType]) {
+            [self operationFailedBlockWithMsg:@"Read Slot Type Error" block:failedBlock];
+            return;
+        }
         if (![self readSlotParams]) {
             [self operationFailedBlockWithMsg:@"Read Slot Params Error" block:failedBlock];
             return;
@@ -142,6 +146,19 @@
 }
 
 #pragma mark - interface
+
+- (BOOL)readSlotType {
+    __block BOOL success = NO;
+    [MKBXTInterface bxt_readSlotDataTypeWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.slotList = returnData[@"result"][@"typeList"];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
 
 - (BOOL)readSlotParams {
     __block BOOL success = NO;
@@ -470,10 +487,10 @@
             return NO;
         }
     }else if (self.slotType == bxt_slotType_beacon) {
-        if (!ValidStr(self.major) || ![self.major integerValue] < 0 || [self.major integerValue] > 65535) {
+        if (!ValidStr(self.major) || [self.major integerValue] < 0 || [self.major integerValue] > 65535) {
             NO;
         }
-        if (!ValidStr(self.minor) || ![self.minor integerValue] < 0 || [self.minor integerValue] > 65535) {
+        if (!ValidStr(self.minor) || [self.minor integerValue] < 0 || [self.minor integerValue] > 65535) {
             NO;
         }
         if (!ValidStr(self.uuid) || self.uuid.length != 32) {
